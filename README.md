@@ -3,6 +3,11 @@
 A fully modular, production-style **CLI application** built in Python for managing electricity billing, customer accounts, payments, complaints, and administrative reporting. The system uses SQLite for persistent storage and follows a clean **CLI → Service → Repository** layered architecture.
 
 ---
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![SQLite](https://img.shields.io/badge/Database-SQLite-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
 
 ## 📋 Table of Contents
 
@@ -84,13 +89,11 @@ All data is stored in a local SQLite database (`data/electricity.db`) that is cr
 Make sure the following are installed on your system:
 
 1. **Python 3.11 or higher**  
-   Download: https://www.python.org/downloads/
+   Download: [Python Official Website](https://www.python.org/downloads/)
 
 2. **pip** (comes bundled with Python)
 
 3. **Required Python packages** — see [Installation](#installation--running)
-
-> **Note:** SQLite is **built into Python** — you do NOT need to install it separately. `colorama` and `tabulate` are the only packages that need to be installed.
 
 ---
 
@@ -99,7 +102,7 @@ Make sure the following are installed on your system:
 ### Step 1 — Clone or download the project
 
 ```bash
-git clone https://github.com/Shaw145/electricity-bill-management.git
+git clone https://github.com/Shaw145/Electricity-Bill-Management.git
 ```
 
 Or download and extract the ZIP, then place the folder anywhere, e.g.:
@@ -148,11 +151,7 @@ Use the credentials below to explore the system without registering:
 | `user001` | `pass001` | `1234567890123` | Rajesh Kumar | Kolkata | 700016 |
 | `user002` | `pass002` | `1234567890124` | Priya Sharma | Mumbai | 400001 |
 | `user003` | `pass003` | `1234567890125` | Amit Singh | Delhi | 110001 |
-| `user004` | `pass004` | `1234567890126` | Sunita Patel | Mumbai | 400050 |
-| `user005` | `pass005` | `1234567890127` | Vikram Rao | Chennai | 600040 |
-| `user006` | `pass006` | `1234567890128` | Deepa Nair | Kolkata | 700091 |
-| `user007` | `pass007` | `1234567890129` | Suresh Verma | Delhi | 110001 |
-| `user008` | `pass008` | `1234567890130` | Ananya Das *(inactive)* | Chennai | 600017 |
+
 
 ### Sample Bill Numbers (for admin testing)
 | Bill No. | Consumer | Month | Status |
@@ -165,7 +164,7 @@ Use the credentials below to explore the system without registering:
 
 ---
 
-<!-- ## Project Structure
+## Project Structure
 
 ```
 Electricity Bill Management/
@@ -225,7 +224,7 @@ Electricity Bill Management/
     └── exceptions/            # Custom exception classes
         ├── custom_exceptions.py
         └── error_handler.py
-``` -->
+```
 
 ---
 
@@ -279,6 +278,25 @@ Contributions, bug reports, and feature requests are welcome!
 Please ensure your code follows the existing layered architecture (CLI → Service → Repository) and includes proper input validation.
 
 --- -->
+
+## Final Notes
+
+This project was built to simulate a real-world electricity billing and customer management system using a fully modular CLI architecture in Python.  
+It demonstrates practical implementation of:
+
+- Object-Oriented Programming (OOP)
+- SQLite database integration
+- Layered architecture
+- Authentication & validation
+- Payment processing
+- Complaint management
+- Reporting & analytics
+- Exception handling
+- File handling
+
+The project is designed to be scalable, maintainable, and easy to extend with future enhancements such as GUI support, REST APIs, or cloud database integration.
+
+---
 
 ## License
 

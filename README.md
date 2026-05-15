@@ -2,12 +2,15 @@
 
 A fully modular, production-style **CLI application** built in Python for managing electricity billing, customer accounts, payments, complaints, and administrative reporting. The system uses SQLite for persistent storage and follows a clean **CLI → Service → Repository** layered architecture.
 
----
+
+<div align="center">
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
----
+</div>
+
 
 ## 📋 Table of Contents
 
